@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kartu Lahan — Nancy Meininta Brahmana</title>
+<title>Kartu Lahan — LAND FOR SALE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -41,9 +41,13 @@
   .card::after{content:"";position:absolute;top:0;right:0;bottom:0;width:56mm;
     background:var(--bg-warm);border-left:var(--whisper)}
 
-  .left{position:relative;z-index:1;max-width:82mm}
+  .left{position:relative;z-index:1;max-width:82mm;display:flex;flex-direction:column;gap:6mm}
   .name{font-size:11.4mm;font-weight:700;line-height:1.02;letter-spacing:-0.5mm;
     color:var(--name);font-feature-settings:"lnum" 1,"locl" 1}
+  .contact{font-size:4mm;font-weight:500;color:var(--text);letter-spacing:0.05mm}
+  .contact span{color:var(--gray-500);font-weight:400}
+  .place{font-size:3.2mm;line-height:1.5;color:var(--gray-500);max-width:74mm}
+  .rule{width:14mm;border-top:var(--whisper)}
 
   .right{position:relative;z-index:1;display:flex;flex-direction:column;
     align-items:center;justify-content:center}
@@ -63,7 +67,7 @@
 <div class="card">
   <div class="left">
     <div>
-      <h1 class="name">Nancy Meininta<br>Brahmana</h1>
+      <h1 class="name">LAND<br>FOR SALE</h1>
     </div>
   </div>
 
